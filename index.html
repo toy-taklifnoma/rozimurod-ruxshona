@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ro‘zimurodjon & Ruxshonaxon — Nikoh va sunnat to‘ylari taklifnomasi</title>
+<meta name="description" content="Ro‘zimurodjon va Ruxshonaxonning nikoh to‘yi hamda Arslonbek, Davlatbek va Abubakirjonning sunnat to‘ylariga taklifnoma · 20-dekabr, 2026">
+<meta property="og:title" content="Ro‘zimurodjon & Ruxshonaxon — Nikoh va sunnat to‘ylari">
+<meta property="og:description" content="Abdusamad Qurbonovlar xonadoni sizni to‘yga taklif etadi · 20.12.2026">
+<meta property="og:image" content="assets/media/rings.jpg">
+<meta name="theme-color" content="#eef2f8">
+<link rel="preload" href="assets/fonts/GreatVibes-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+/* =====================  SOZLAMALAR: pastdagi CONFIG (script) ichida  ===================== */
+@font-face{font-family:"Vibes";src:url("assets/fonts/GreatVibes-Regular.ttf") format("truetype");font-display:block}
+@font-face{font-family:"Hand";src:url("assets/fonts/Parisienne-Regular.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"Corm";src:url("assets/fonts/CormorantGaramond[wght].ttf") format("truetype");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Corm";src:url("assets/fonts/CormorantGaramond-Italic[wght].ttf") format("truetype");font-weight:300 700;font-style:italic;font-display:swap}
+
+:root{
+  --ivory:#fbf8f4; --paper:#f6f1ec; --lilac:#b9c8e0; --lilac-d:#3f6296; --plum:#1f3256; --ink:#2f3a4d;
+  --gold1:#f3e2a9; --gold2:#d4b062; --gold3:#a8822f; --gold4:#7a5a1c;
+  --gold: linear-gradient(135deg,var(--gold1) 0%,var(--gold2) 35%,var(--gold3) 65%,var(--gold1) 100%);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#e3e8f0}
+body{font-family:"Corm",Georgia,serif;color:var(--ink);-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+body.locked{overflow:hidden;height:100vh}
+.app{max-width:480px;margin:0 auto;background:var(--ivory);position:relative;min-height:100vh;box-shadow:0 0 60px rgba(80,60,90,.18)}
+img,video{display:block;max-width:100%}
+.gold-text{background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ===================== MUQOVA: naqshinkor kalit teshigi va antiqa kalit ===================== */
+.gate{position:fixed;inset:0;z-index:50;display:flex;justify-content:center;overflow:hidden;
+  background:#ece5da;transition:opacity 1.1s ease}
+.gate.done{pointer-events:none}
+.gate.fade{opacity:0}
+.stage{position:relative;width:100%;max-width:480px;height:100%;
+  background:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .3  0 0 0 .09 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),
+    radial-gradient(120% 80% at 50% 38%,#f7f2ea 0%,#efe8dd 55%,#e4dace 100%);
+  box-shadow:0 0 60px rgba(80,60,40,.15);transform-origin:50% 40%;will-change:transform}
+.gate.zoom .stage{transition:transform 1.5s cubic-bezier(.7,0,.2,1)}
+
+
+.escut{position:absolute;left:50%;top:40%;width:min(46vw,196px);aspect-ratio:2/3;transform:translate(-50%,-50%)}
+.escut svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 1px 0 rgba(255,255,255,.7)) drop-shadow(0 6px 8px rgba(110,80,30,.28))}
+.holeglow{position:absolute;left:50%;top:50%;width:14px;height:14px;margin:-7px;border-radius:50%;opacity:0;pointer-events:none;
+  background:radial-gradient(circle,#fffbe9 0%,rgba(255,236,170,.85) 35%,rgba(255,220,140,0) 70%)}
+.gate.glow .holeglow{animation:hglow 1.6s ease-out forwards}
+@keyframes hglow{0%{opacity:0;transform:scale(1)}35%{opacity:1;transform:scale(6)}100%{opacity:1;transform:scale(40)}}
+
+.keylayer{position:absolute;inset:0;pointer-events:none}
+.key{position:absolute;left:50%;top:66%;width:min(52vw,220px);aspect-ratio:3/1;transform:translate(-50%,-50%);
+  border:0;background:none;padding:0;cursor:pointer;pointer-events:auto;outline:none;-webkit-tap-highlight-color:transparent}
+.key svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 1px 0 rgba(255,255,255,.6)) drop-shadow(0 7px 7px rgba(110,80,30,.3))}
+.key .float{display:block;width:100%;height:100%;animation:kfloat 3.2s ease-in-out infinite}
+@keyframes kfloat{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-6px) rotate(1.5deg)}}
+.gate.unlocking .key .float{animation:none}
+
+.g-bottom{position:absolute;left:0;right:0;bottom:8vh;text-align:center;transition:opacity .6s}
+.gate-names{font-family:"Vibes";font-size:min(8.2vw,37px);line-height:1.1;white-space:nowrap;
+  background:linear-gradient(100deg,#b38a3e 0%,#e6cd8b 30%,#a9803a 55%,#d9bb72 80%,#9a7330 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 1px 0 rgba(255,255,255,.8))}
+.gate-names .amp{display:inline-block;font-size:.85em;margin:0 .25em}
+.gate-date{margin-top:4px;font-size:16px;letter-spacing:.32em;padding-left:.32em;color:#a98547}
+.hint{margin-top:16px;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:#a98547;padding-left:.3em;
+  animation:blink 2.6s ease-in-out infinite;cursor:pointer}
+@keyframes blink{0%,100%{opacity:.45}50%{opacity:1}}
+.gate.unlocking .g-bottom{opacity:0}
+.sparkle{position:absolute;width:5px;height:5px;border-radius:50%;background:#fff6d6;box-shadow:0 0 8px 2px rgba(255,214,120,.85);pointer-events:none;
+  animation:fly 1.1s ease-out forwards;z-index:5}
+@keyframes fly{to{transform:translate(var(--dx),var(--dy)) scale(.2);opacity:0}}
+
+/* ===================== SAHIFA ===================== */
+.hero{position:relative;height:100vh;min-height:620px;overflow:hidden;display:flex;align-items:flex-start;justify-content:center;text-align:center}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(251,248,244,.92) 0%,rgba(251,248,244,.55) 34%,rgba(251,248,244,0) 55%,rgba(251,248,244,0) 82%,var(--ivory) 100%)}
+.hero-text{position:relative;margin-top:11vh;padding:0 20px}
+.eyebrow{font-size:14px;letter-spacing:.45em;text-transform:uppercase;color:var(--lilac-d);padding-left:.45em}
+.hero h1{font-family:"Vibes";font-weight:400;font-size:min(14vw,62px);line-height:1;color:var(--plum);margin-top:14px}
+.hero h1 .amp{display:block;font-size:46px;margin:2px 0}
+.hero .date{margin-top:16px;font-size:20px;letter-spacing:.38em;padding-left:.38em}
+.scroll-cue{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);font-size:13px;letter-spacing:.3em;color:var(--plum);opacity:.7;text-transform:uppercase}
+.scroll-cue::after{content:"";display:block;width:1px;height:34px;margin:10px auto 0;background:linear-gradient(var(--plum),transparent);animation:cue 2s infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+section{padding:64px 28px;text-align:center;position:relative}
+.title{font-family:"Vibes";font-weight:400;font-size:50px;color:var(--plum);line-height:1.1}
+.divider{width:180px;height:20px;margin:10px auto 24px}
+.lead{font-size:21px;line-height:1.6;color:var(--ink)}
+.lead b{font-weight:600;color:var(--plum)}
+.quote{margin-top:26px;font-style:italic;font-size:19px;color:var(--lilac-d);line-height:1.5}
+
+.rings-photo{width:100%;aspect-ratio:9/12;object-fit:cover;border-radius:200px 200px 14px 14px;border:1px solid rgba(168,130,47,.35);padding:8px;background:#fff;margin:26px auto 0;max-width:300px}
+
+/* countdown */
+.cd{display:flex;justify-content:center;gap:10px;margin-top:8px}
+.cd div{width:76px;padding:16px 0 12px;border:1px solid rgba(168,130,47,.4);border-radius:40px 40px 10px 10px;background:linear-gradient(#fff,#f1f5fa)}
+.cd b{display:block;font-size:34px;font-weight:600;color:var(--plum);font-variant-numeric:tabular-nums}
+.cd span{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--lilac-d)}
+.cal-btn{margin-top:26px}
+
+/* timeline */
+.tl{position:relative;max-width:330px;margin:10px auto 0;text-align:left}
+.tl::before{content:"";position:absolute;left:84px;top:8px;bottom:8px;width:1px;background:linear-gradient(transparent,var(--gold2),transparent)}
+.tl-row{display:flex;align-items:center;gap:44px;padding:14px 0;position:relative}
+.tl-row time{width:60px;text-align:right;font-size:22px;font-weight:600;color:var(--plum);font-variant-numeric:tabular-nums}
+.tl-row::before{content:"";position:absolute;left:79px;width:11px;height:11px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px var(--ivory)}
+.tl-row p{font-size:19px;line-height:1.3}
+
+/* venue */
+.venue-card+.venue-card{margin-top:18px}
+.venue-tag{font-size:14px;letter-spacing:.3em;text-transform:uppercase;color:var(--lilac-d);padding-left:.3em}
+.venue-time{font-size:22px;font-weight:600;color:var(--plum);margin-top:4px}
+.venue-card{background:#fff;border:1px solid rgba(168,130,47,.3);border-radius:18px;padding:26px 20px;box-shadow:0 14px 30px -18px rgba(80,60,90,.35)}
+.venue-name{font-family:"Hand";font-size:34px;color:var(--plum)}
+.venue-addr{font-size:18px;margin-top:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:30px;border:0;cursor:pointer;
+  font-family:"Corm";font-size:17px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#4a360c;background:var(--gold);
+  box-shadow:0 8px 18px -8px rgba(122,90,28,.6), inset 0 1px 0 rgba(255,255,255,.6);text-decoration:none}
+.btn.ghost{background:#fff;color:var(--plum);border:1px solid rgba(168,130,47,.5);box-shadow:none}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+
+/* video */
+.vbox{position:relative;max-width:300px;margin:6px auto 0;border-radius:22px;overflow:hidden;border:1px solid rgba(168,130,47,.35);padding:7px;background:#fff;box-shadow:0 20px 40px -22px rgba(80,60,90,.5)}
+.vbox video{width:100%;border-radius:16px;aspect-ratio:9/16;object-fit:cover;background:#e9eef6}
+
+/* dress */
+.swatches{display:flex;justify-content:center;gap:14px;margin-top:6px}
+.swatches i{width:46px;height:46px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px rgba(168,130,47,.45),0 6px 12px -6px rgba(0,0,0,.3)}
+
+/* rsvp */
+form{max-width:360px;margin:6px auto 0;text-align:left;display:grid;gap:14px}
+label.f{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--lilac-d)}
+input[type=text],textarea,select{width:100%;margin-top:6px;padding:14px 16px;border-radius:14px;border:1px solid rgba(63,98,150,.4);background:#fff;font:inherit;font-size:18px;color:var(--plum);outline:none}
+input[type=text]:focus,textarea:focus,select:focus{border-color:var(--gold3);box-shadow:0 0 0 3px rgba(212,176,98,.2)}
+.choices{display:grid;gap:8px;margin-top:6px}
+.choices label{display:flex;align-items:center;gap:12px;padding:13px 16px;border-radius:14px;border:1px solid rgba(63,98,150,.35);background:#fff;font-size:18px;cursor:pointer}
+.choices input{accent-color:var(--gold3);width:18px;height:18px}
+.choices label:has(input:checked){border-color:var(--gold3);background:#fffaf0}
+.err{color:#a33;font-size:16px;min-height:20px}
+form .btn{width:100%}
+
+footer{padding:60px 24px 90px;text-align:center;background:linear-gradient(var(--ivory),#e9eef6)}
+footer .sign{font-family:"Vibes";font-size:min(10vw,44px);line-height:1.15;color:var(--plum);margin-top:6px}
+footer small{display:block;margin-top:26px;font-size:13px;letter-spacing:.2em;color:var(--lilac-d)}
+
+/* music button */
+.music{position:fixed;right:max(16px,calc(50% - 240px + 16px));bottom:18px;z-index:40;width:52px;height:52px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--gold);box-shadow:0 8px 20px -6px rgba(122,90,28,.6);display:none;align-items:center;justify-content:center}
+.music.show{display:flex}
+.music .bars{display:flex;gap:3px;align-items:flex-end;height:18px}
+.music .bars i{width:3px;height:6px;background:#4a360c;border-radius:2px}
+.music.playing .bars i{animation:eq .9s ease-in-out infinite}
+.music.playing .bars i:nth-child(2){animation-delay:.2s}.music.playing .bars i:nth-child(3){animation-delay:.4s}.music.playing .bars i:nth-child(4){animation-delay:.1s}
+@keyframes eq{0%,100%{height:5px}50%{height:18px}}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:60;background:rgba(31,50,86,.45);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:24px}
+.modal.show{display:flex}
+.modal-card{background:var(--ivory);border-radius:22px;padding:34px 26px;text-align:center;max-width:340px;border:1px solid rgba(168,130,47,.4)}
+.modal-card h3{font-family:"Vibes";font-weight:400;font-size:46px;color:var(--plum)}
+.modal-card p{font-size:19px;margin:10px 0 22px;line-height:1.5}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1s cubic-bezier(.22,.68,0,1),transform 1s cubic-bezier(.22,.68,0,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.15s}.d2{transition-delay:.3s}.d3{transition-delay:.45s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body class="locked">
+
+<!-- ===================== MUQOVA: kalit teshigi va kalit ===================== -->
+<div class="gate" id="gate" aria-label="Taklifnomani ochish">
+  <div class="stage" id="stage">
+
+    <div class="escut" id="escut">
+      <svg viewBox="-100 -150 200 300" aria-hidden="true">
+        <defs>
+          <linearGradient id="gEs" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#f1dfa6"/><stop offset=".3" stop-color="#d2ad63"/><stop offset=".55" stop-color="#b48c43"/><stop offset=".8" stop-color="#e2c784"/><stop offset="1" stop-color="#a47d36"/>
+              </linearGradient>
+          <radialGradient id="gPl" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#f6ecd2"/><stop offset="1" stop-color="#e3cf9f"/></radialGradient>
+          <linearGradient id="gHole" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c130b"/><stop offset="1" stop-color="#3a2814"/></linearGradient>
+          <g id="half" fill="none" stroke="url(#gEs)" stroke-linecap="round" stroke-linejoin="round">
+            <!-- yon C-jingalaklar -->
+            <path d="M-50 -58 C-78 -66 -86 -30 -66 -24 C-54 -21 -54 -38 -63 -36" stroke-width="5"/>
+            <path d="M-50 58 C-78 66 -86 30 -66 24 C-54 21 -54 38 -63 36" stroke-width="5"/>
+            <path d="M-60 -8 C-76 -2 -76 2 -60 8" stroke-width="4"/>
+            <path d="M-66 0 C-84 -10 -92 6 -82 12 C-76 16 -72 8 -77 6" stroke-width="3.2"/>
+            <!-- yuqori va pastki barg-jingalaklar -->
+            <path d="M-8 -92 C-30 -104 -46 -92 -40 -80 C-36 -72 -26 -78 -30 -84" stroke-width="4"/>
+            <path d="M-20 -84 C-34 -118 -18 -126 -8 -116" stroke-width="3"/>
+            <path d="M-8 92 C-30 104 -46 92 -40 80 C-36 72 -26 78 -30 84" stroke-width="4"/>
+            <path d="M-20 86 C-32 112 -16 118 -8 110" stroke-width="3"/>
+            <!-- diagonal novdalar -->
+            <path d="M-44 -70 C-62 -92 -76 -78 -70 -66 C-66 -60 -58 -64 -62 -70" stroke-width="3"/>
+            <path d="M-44 70 C-62 92 -76 78 -70 66 C-66 60 -58 64 -62 70" stroke-width="3"/>
+            <path d="M-58 -46 C-74 -48 -84 -60 -80 -72" stroke-width="2.4"/>
+            <path d="M-58 46 C-74 48 -84 60 -80 72" stroke-width="2.4"/>
+          </g>
+          <g id="leaves" fill="url(#gEs)">
+            <ellipse cx="-72" cy="-50" rx="7" ry="3" transform="rotate(-40 -72 -50)"/>
+            <ellipse cx="-72" cy="50" rx="7" ry="3" transform="rotate(40 -72 50)"/>
+            <ellipse cx="-86" cy="-22" rx="6" ry="2.6" transform="rotate(-70 -86 -22)"/>
+            <ellipse cx="-86" cy="22" rx="6" ry="2.6" transform="rotate(70 -86 22)"/>
+            <ellipse cx="-34" cy="-104" rx="6" ry="2.6" transform="rotate(-20 -34 -104)"/>
+            <ellipse cx="-34" cy="104" rx="6" ry="2.6" transform="rotate(20 -34 104)"/>
+            <circle cx="-52" cy="-82" r="2.6"/><circle cx="-52" cy="82" r="2.6"/>
+            <circle cx="-90" cy="0" r="3"/>
+          </g>
+        </defs>
+        <!-- yon naqshlar (chap + ko'zgu) -->
+        <use href="#half"/><use href="#half" transform="scale(-1 1)"/>
+        <use href="#leaves"/><use href="#leaves" transform="scale(-1 1)"/>
+        <!-- yuqori toj va pastki tomchi -->
+        <g fill="url(#gEs)">
+          <path d="M0 -146 C6 -136 8 -128 0 -118 C-8 -128 -6 -136 0 -146z"/>
+          <circle cx="0" cy="-112" r="3.4"/>
+          <path d="M0 -106 C14 -104 20 -96 14 -90 C8 -94 4 -96 0 -96 C-4 -96 -8 -94 -14 -90 C-20 -96 -14 -104 0 -106z"/>
+          <path d="M0 146 C7 134 9 124 0 114 C-9 124 -7 134 0 146z"/>
+          <circle cx="0" cy="108" r="3.4"/>
+          <path d="M0 102 C14 100 20 92 14 86 C8 90 4 92 0 92 C-4 92 -8 90 -14 86 C-20 92 -14 100 0 102z"/>
+        </g>
+        <!-- halqalar -->
+        <ellipse cx="0" cy="0" rx="56" ry="80" fill="none" stroke="url(#gEs)" stroke-width="4.2" stroke-dasharray="0 8.6" stroke-linecap="round"/>
+        <ellipse cx="0" cy="0" rx="49" ry="71" fill="none" stroke="url(#gEs)" stroke-width="2"/>
+        <ellipse cx="0" cy="0" rx="43" ry="63" fill="url(#gPl)" stroke="url(#gEs)" stroke-width="5"/>
+        <ellipse cx="0" cy="0" rx="36" ry="55" fill="none" stroke="#b08a45" stroke-opacity=".55" stroke-width="1"/>
+        <!-- ichki gul naqshi -->
+        <g fill="none" stroke="url(#gEs)" stroke-width="2.2" stroke-linecap="round" opacity=".9">
+          <path d="M0 -46 C10 -40 12 -30 0 -24 C-12 -30 -10 -40 0 -46z"/>
+          <path d="M0 46 C10 40 12 30 0 24 C-12 30 -10 40 0 46z"/>
+          <path d="M-14 -36 C-26 -30 -28 -14 -22 -6"/><path d="M14 -36 C26 -30 28 -14 22 -6"/>
+          <path d="M-14 36 C-26 30 -28 14 -22 6"/><path d="M14 36 C26 30 28 14 22 6"/>
+        </g>
+        <!-- kalit teshigi -->
+        <circle cx="0" cy="-6" r="14" fill="none" stroke="url(#gEs)" stroke-width="3"/>
+        <path d="M0 -15 a9 9 0 0 1 5 16.5 l4.5 18 h-19 l4.5 -18 a9 9 0 0 1 5 -16.5z" fill="url(#gHole)" stroke="#8a6a2e" stroke-width="1.2"/>
+      </svg>
+      <div class="holeglow" id="holeglow"></div>
+    </div>
+
+    <div class="keylayer" id="keylayer">
+      <button class="key" id="key" aria-label="Kalitni bosib, taklifnomani oching"><span class="float">
+        <svg viewBox="0 0 240 80" aria-hidden="true">
+          <defs>
+            <linearGradient id="gKy" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f3e3ad"/><stop offset=".35" stop-color="#d6b468"/><stop offset=".6" stop-color="#a98139"/><stop offset="1" stop-color="#e0c47e"/>
+            </linearGradient>
+          </defs>
+          <g fill="url(#gKy)" stroke="#86662a" stroke-opacity=".5" stroke-width=".8">
+            <!-- naqshinkor bosh (chapda) -->
+            <circle cx="26" cy="22" r="12"/><circle cx="26" cy="58" r="12"/><circle cx="8" cy="40" r="11"/><circle cx="44" cy="40" r="10"/>
+            <circle cx="26" cy="40" r="17"/>
+          </g>
+          <g fill="#ece4d8">
+            <circle cx="26" cy="22" r="5.5"/><circle cx="26" cy="58" r="5.5"/><circle cx="8" cy="40" r="5"/>
+            <path d="M26 30 C33 30 36 36 26 48 C16 36 19 30 26 30z"/>
+          </g>
+          <g fill="url(#gKy)" stroke="#86662a" stroke-opacity=".5" stroke-width=".8">
+            <!-- bo'yin va halqalar -->
+            <rect x="50" y="33" width="14" height="14" rx="3"/>
+            <rect x="64" y="30" width="5" height="20" rx="2.5"/><rect x="71" y="31.5" width="4" height="17" rx="2"/>
+            <!-- tana -->
+            <rect x="75" y="36" width="152" height="8" rx="4"/>
+            <rect x="120" y="34.5" width="4" height="11" rx="2"/>
+            <!-- tishlar (o'ngda) -->
+            <path d="M196 44 h30 v6 h-6 v6 h6 v8 h-12 v-6 h-6 v6 h-12z"/>
+          </g>
+        </svg>
+      </span></button>
+    </div>
+
+    <div class="g-bottom">
+      <div class="gate-names"><span id="gG"></span><span class="amp">&amp;</span><span id="gB"></span></div>
+      <div class="gate-date" id="gateDate">20.12.2026</div>
+      <div class="hint" id="hint">Kalitni bosing</div>
+    </div>
+  </div>
+</div>
+
+<button class="music" id="musicBtn" aria-label="Musiqa"><span class="bars"><i></i><i></i><i></i><i></i></span></button>
+<audio id="bgm" src="assets/media/musiqa.mp3" loop preload="auto"></audio>
+
+<main class="app" id="app">
+  <!-- HERO -->
+  <header class="hero">
+    <img class="poster" src="assets/media/hero-poster.jpg" alt="">
+    <video id="heroVid" src="assets/media/hero.mp4" poster="assets/media/hero-poster.jpg" muted playsinline preload="auto"></video>
+    <div class="veil"></div>
+    <div class="hero-text">
+      <div class="eyebrow rv">Nikoh va sunnat to‘ylari</div>
+      <h1 class="rv d1"><span class="n-g"></span><span class="amp gold-text">&amp;</span><span class="n-b"></span></h1>
+      <div class="date rv d2" id="heroDate">20 · 12 · 2026</div>
+    </div>
+    <div class="scroll-cue">pastga</div>
+  </header>
+
+  <!-- TAKLIF -->
+  <section>
+    <h2 class="title rv">Aziz mehmon</h2>
+    <svg class="divider rv" viewBox="0 0 180 20"><path d="M0 10 H70 M110 10 H180" stroke="#c59d4a" stroke-width="1"/><path d="M90 2 l7 8 -7 8 -7 -8z" fill="none" stroke="#c59d4a"/><circle cx="90" cy="10" r="2" fill="#c59d4a"/></svg>
+    <p class="lead rv d1"><b>Hurmatli va aziz mehmon!</b><br>
+      Sizni farzandlarimiz <b class="n-g"></b> va <b class="n-b"></b>larning <b>nikoh to‘ylari</b> hamda
+      <b>Arslonbek, Davlatbek</b> va <b>Abubakirjon</b>larning <b>sunnat to‘ylari</b> munosabati bilan
+      2026-yilning <b>20-dekabr</b> kuni yoziladigan to‘y dasturxonimizga taklif etamiz.</p>
+    <p class="quote rv d2">«Ikki qalbning bir bo‘lishi — Allohning eng go‘zal ne’mati»</p>
+    <img class="rings-photo rv d3" src="assets/media/rings.jpg" alt="Oltin uzuklar">
+  </section>
+
+  <!-- SANOQ -->
+  <section style="background:linear-gradient(#eef2f8,var(--ivory))">
+    <h2 class="title rv">To‘yga qoldi</h2>
+    <svg class="divider rv" viewBox="0 0 180 20"><path d="M0 10 H70 M110 10 H180" stroke="#c59d4a" stroke-width="1"/><path d="M90 2 l7 8 -7 8 -7 -8z" fill="none" stroke="#c59d4a"/><circle cx="90" cy="10" r="2" fill="#c59d4a"/></svg>
+    <div class="cd rv d1">
+      <div><b id="cdD">0</b><span>kun</span></div>
+      <div><b id="cdH">0</b><span>soat</span></div>
+      <div><b id="cdM">0</b><span>daqiqa</span></div>
+      <div><b id="cdS">0</b><span>soniya</span></div>
+    </div>
+    <p class="lead rv d2" style="margin-top:22px" id="whenLine"></p>
+    <div class="cal-btn rv d3"><button class="btn ghost" id="calBtn">Kalendarga qo‘shish</button></div>
+  </section>
+
+  <!-- DASTUR -->
+  <section>
+    <h2 class="title rv">Kun dasturi</h2>
+    <svg class="divider rv" viewBox="0 0 180 20"><path d="M0 10 H70 M110 10 H180" stroke="#c59d4a" stroke-width="1"/><path d="M90 2 l7 8 -7 8 -7 -8z" fill="none" stroke="#c59d4a"/><circle cx="90" cy="10" r="2" fill="#c59d4a"/></svg>
+    <div class="tl" id="program"></div>
+  </section>
+
+  <!-- MANZIL -->
+  <section id="venueSec" style="background:linear-gradient(var(--ivory),#eef2f8)">
+    <h2 class="title rv">Manzil</h2>
+    <svg class="divider rv" viewBox="0 0 180 20"><path d="M0 10 H70 M110 10 H180" stroke="#c59d4a" stroke-width="1"/><path d="M90 2 l7 8 -7 8 -7 -8z" fill="none" stroke="#c59d4a"/><circle cx="90" cy="10" r="2" fill="#c59d4a"/></svg>
+    <div id="venues"></div>
+  </section>
+
+  <!-- VIDEO -->
+  <section>
+    <h2 class="title rv">Video taklifnoma</h2>
+    <svg class="divider rv" viewBox="0 0 180 20"><path d="M0 10 H70 M110 10 H180" stroke="#c59d4a" stroke-width="1"/><path d="M90 2 l7 8 -7 8 -7 -8z" fill="none" stroke="#c59d4a"/><circle cx="90" cy="10" r="2" fill="#c59d4a"/></svg>
+    <div class="vbox rv d1"><video id="inviteVid" src="assets/media/taklifnoma-video.mp4" poster="assets/media/rings.jpg" controls playsinline preload="none"></video></div>
+    <div class="btns rv d2"><a class="btn ghost" href="assets/media/taklifnoma-video.mp4" download>Videoni yuklab olish</a></div>
+  </section>
+
+  <!-- DRESS-KOD -->
+  <section id="dressSec" style="background:linear-gradient(#eef2f8,var(--ivory))">
+    <h2 class="title rv">Dress-kod</h2>
+    <svg class="divider rv" viewBox="0 0 180 20"><path d="M0 10 H70 M110 10 H180" stroke="#c59d4a" stroke-width="1"/><path d="M90 2 l7 8 -7 8 -7 -8z" fill="none" stroke="#c59d4a"/><circle cx="90" cy="10" r="2" fill="#c59d4a"/></svg>
+    <p class="lead rv d1" style="margin-bottom:20px">Bayramimiz ranglarini qo‘llab-quvvatlasangiz, biz uchun katta quvonch bo‘ladi.</p>
+    <div class="swatches rv d2" id="swatches"></div>
+  </section>
+
+  <!-- RSVP -->
+  <section>
+    <h2 class="title rv">Kelasizmi?</h2>
+    <svg class="divider rv" viewBox="0 0 180 20"><path d="M0 10 H70 M110 10 H180" stroke="#c59d4a" stroke-width="1"/><path d="M90 2 l7 8 -7 8 -7 -8z" fill="none" stroke="#c59d4a"/><circle cx="90" cy="10" r="2" fill="#c59d4a"/></svg>
+    <p class="lead rv d1" style="margin-bottom:22px">Iltimos, tashrifingizni oldindan tasdiqlang — biz sizni kutib olishga tayyorlanamiz.</p>
+    <form id="rsvp" class="rv d2" novalidate>
+      <label class="f">Ismingiz<input type="text" id="rName" autocomplete="name" placeholder="Masalan: Akmal aka"></label>
+      <div><span class="f" style="font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--lilac-d)">Javobingiz</span>
+        <div class="choices">
+          <label><input type="radio" name="att" value="Albatta kelaman"> Albatta kelaman</label>
+          <label><input type="radio" name="att" value="Oilam bilan kelaman"> Oilam bilan kelaman</label>
+          <label><input type="radio" name="att" value="Afsuski, kela olmayman"> Afsuski, kela olmayman</label>
+        </div>
+      </div>
+      <label class="f">Necha kishi bo‘lasiz?
+        <select id="rCount"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option></select></label>
+      <label class="f">Tilagingiz (ixtiyoriy)<textarea id="rWish" rows="3" placeholder="Yosh oila va to‘ybolalarga tilaklaringiz…"></textarea></label>
+      <div class="err" id="rErr"></div>
+      <button class="btn" id="rBtn" type="submit">Javobni yuborish</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="lead rv">Hurmat bilan,</div>
+    <div class="sign rv d1">Abdusamad Qurbonovlar</div>
+    <div class="lead rv d2" style="font-style:italic">xonadoni</div>
+    <small>20 · 12 · 2026</small>
+  </footer>
+</main>
+
+<div class="modal" id="thanks"><div class="modal-card">
+  <h3>Rahmat!</h3><p id="thanksText">Javobingiz qabul qilindi. Sizni to‘yimizda ko‘rishdan baxtiyormiz!</p>
+  <button class="btn" id="thanksClose">Yopish</button>
+</div></div>
+
+<script>
+/* =====================  SOZLAMALAR  ===================== */
+const CONFIG = {
+  groom: "Ro‘zimurodjon",
+  bride: "Ruxshonaxon",
+  dateISO: "2026-12-20T08:00:00+05:00",          // birinchi tadbir (nahorgi osh), Toshkent vaqti
+  bazmISO: "2026-12-20T16:30:00+05:00",          // kechki bazm
+  whenText: "Yakshanba, 20-dekabr · nahorgi osh soat 08:00",
+  venues: [                                       // bo'sh bo'lsa Manzil bo'limi yashiriladi
+    { tag: "Nahorgi osh", name: "«Guliston» qishlog‘i", address: "Mirishkor tumani", time: "08:00",
+      mapQuery: "Guliston qishlog‘i, Mirishkor tumani, Qashqadaryo" },
+    { tag: "Kechki bazm", name: "«Rahim ota» to‘yxonasi", address: "Kasbi tumani", time: "16:30",
+      mapQuery: "Rahim ota to‘yxonasi, Kasbi tumani, Qashqadaryo" },
+  ],
+  program: [
+    ["08:00", "Nahorgi osh · «Guliston» qishlog‘i"],
+    ["16:30", "Kechki bazm · «Rahim ota» to‘yxonasi"],
+  ],
+  dressColors: ["#1f3256", "#f6f1e6", "#d4b062", "#3f6296"], // bo'sh massiv = bo'lim yashiriladi
+  // Javoblar shu ntfy mavzusiga keladi (ntfy ilovasida shu nomga obuna bo'ling). Bo'sh bo'lsa — yuborilmaydi.
+  ntfyTopic: "rozimurod-ruxshona-toy-4m8x2",
+};
+/* ======================================================== */
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+// ismlar
+document.querySelectorAll(".n-g").forEach(e => e.textContent = CONFIG.groom);
+document.querySelectorAll(".n-b").forEach(e => e.textContent = CONFIG.bride);
+$("gG").textContent = CONFIG.groom; $("gB").textContent = CONFIG.bride;
+$("whenLine").textContent = CONFIG.whenText;
+
+// dastur
+$("program").innerHTML = CONFIG.program.map(([t, p], i) =>
+  `<div class="tl-row rv d${Math.min(i,3)}"><time>${esc(t)}</time><p>${esc(p)}</p></div>`).join("");
+
+// manzil
+if (!CONFIG.venues.length) $("venueSec").style.display = "none";
+else {
+  $("venues").innerHTML = CONFIG.venues.map((v, i) => {
+    const q = encodeURIComponent(v.mapQuery);
+    return `<div class="venue-card rv d${i + 1}">
+      <div class="venue-tag">${esc(v.tag)}</div>
+      <div class="venue-name">${esc(v.name)}</div>
+      <div class="venue-addr">${esc(v.address)}</div>
+      <div class="venue-time">soat ${esc(v.time)} da</div>
+      <div class="btns">
+        <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${q}">Google Maps</a>
+        <a class="btn ghost" target="_blank" rel="noopener" href="https://yandex.uz/maps/?text=${q}">Yandex</a>
+      </div></div>`;
+  }).join("");
+}
+// dress-kod
+if (!CONFIG.dressColors.length) $("dressSec").style.display = "none";
+else $("swatches").innerHTML = CONFIG.dressColors.map(c => `<i style="background:${esc(c)}"></i>`).join("");
+
+
+/* ---------- kalit bilan ochish ---------- */
+if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+window.scrollTo(0, 0);
+const gate = $("gate"), key = $("key"), bgm = $("bgm"), mbtn = $("musicBtn");
+let opened = false;
+const wait = (ms) => new Promise(r => setTimeout(r, ms));
+
+function sparkles(x, y, n = 18) {
+  for (let i = 0; i < n; i++) {
+    const sp = document.createElement("span");
+    sp.className = "sparkle";
+    const a = Math.random() * Math.PI * 2, d = 30 + Math.random() * 80;
+    sp.style.left = x + "px"; sp.style.top = y + "px";
+    sp.style.setProperty("--dx", Math.cos(a) * d + "px");
+    sp.style.setProperty("--dy", Math.sin(a) * d + "px");
+    gate.appendChild(sp);
+    setTimeout(() => sp.remove(), 1200);
+  }
+}
+
+async function openGate() {
+  if (opened) return; opened = true;
+  // musiqa foydalanuvchi bosgan zahoti (iOS talabi)
+  bgm.volume = 0; bgm.play().then(() => { mbtn.classList.add("playing"); fadeVol(0.8, 2500); }).catch(() => {});
+  mbtn.classList.add("show");
+  gate.classList.add("unlocking");
+
+  const stage = $("stage"), layer = $("keylayer");
+  const sr = stage.getBoundingClientRect();
+  const er = $("escut").getBoundingClientRect();
+  // teshik markazi: SVG koordinatasida (0, 2) — viewBox -100..100 / -150..150
+  const hx = er.left + er.width / 2 - sr.left, hy = er.top + er.height * (152 / 300) - sr.top;
+  const kr = key.getBoundingClientRect();
+  const kw = kr.width, kcx = kr.left + kw / 2 - sr.left, kcy = kr.top + kr.height / 2 - sr.top;
+  // 180° burilgach tishli uchi chapda bo'ladi; uchi teshikdan biroz o'ngda to'xtaydi
+  const tipGap = kw * 0.06;
+  const x1 = hx + tipGap + kw * 0.47 - kcx, y1 = hy - kcy;
+  const ease = "cubic-bezier(.6,0,.25,1)";
+
+  // 1) kalit ko'tarilib, burilib teshik oldiga keladi
+  await key.animate([
+    { transform: "translate(-50%,-50%)" },
+    { transform: `translate(calc(-50% + ${x1 * .5}px), calc(-50% + ${y1 * .5 - 40}px)) rotate(110deg) scale(1.05)`, offset: .55 },
+    { transform: `translate(calc(-50% + ${x1}px), calc(-50% + ${y1}px)) rotate(180deg)` }
+  ], { duration: 1300, easing: ease, fill: "forwards" }).finished;
+
+  // 2) teshikka kiradi: teshikdan chapdagi qism ko'rinmaydi
+  layer.style.clipPath = `inset(0 0 0 ${hx}px)`;
+  const ins = kw * 0.36;
+  await key.animate([
+    { transform: `translate(calc(-50% + ${x1}px), calc(-50% + ${y1}px)) rotate(180deg)` },
+    { transform: `translate(calc(-50% + ${x1 - ins}px), calc(-50% + ${y1}px)) rotate(180deg)` }
+  ], { duration: 750, easing: "cubic-bezier(.4,0,.2,1)", fill: "forwards" }).finished;
+
+  // 3) buraladi (bosh o'z o'qi atrofida)
+  stage.style.perspective = "700px";
+  await key.animate([
+    { transform: `translate(calc(-50% + ${x1 - ins}px), calc(-50% + ${y1}px)) rotate(180deg) rotateX(0)` },
+    { transform: `translate(calc(-50% + ${x1 - ins}px), calc(-50% + ${y1}px)) rotate(180deg) rotateX(78deg)` }
+  ], { duration: 800, easing: "cubic-bezier(.5,0,.3,1.25)", fill: "forwards" }).finished;
+  if (navigator.vibrate) navigator.vibrate(30);
+  sparkles(hx, hy, 24);
+
+  // 4) teshikdan nur chiqadi va ekran teshik ichiga "kiradi"
+  gate.classList.add("glow");
+  await wait(350);
+  stage.style.transformOrigin = `${hx}px ${hy}px`;
+  gate.classList.add("zoom");
+  stage.style.transform = "scale(7)";
+  document.body.classList.remove("locked");
+  $("heroVid").play().catch(() => {});
+  await wait(700);
+  gate.classList.add("fade");
+  revealHero();
+  await wait(1200);
+  gate.classList.add("done");
+  gate.style.display = "none";
+}
+key.addEventListener("click", openGate);
+$("hint").addEventListener("click", openGate);
+
+function fadeVol(to, ms) {
+  const from = bgm.volume, t0 = performance.now();
+  (function step(t) { const k = Math.min(1, (t - t0) / ms); bgm.volume = from + (to - from) * k; if (k < 1) requestAnimationFrame(step); })(t0);
+}
+mbtn.addEventListener("click", () => {
+  if (bgm.paused) { bgm.play(); mbtn.classList.add("playing"); }
+  else { bgm.pause(); mbtn.classList.remove("playing"); }
+});
+// video taklifnoma o'ynasa fon musiqasi to'xtaydi
+$("inviteVid").addEventListener("play", () => { bgm.pause(); mbtn.classList.remove("playing"); });
+
+/* ---------- scroll reveal ---------- */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .15 });
+function revealHero() { document.querySelectorAll(".hero .rv").forEach(e => e.classList.add("in")); }
+document.querySelectorAll(".rv").forEach(e => { if (!e.closest(".hero")) io.observe(e); });
+
+/* ---------- teskari sanoq ---------- */
+const target = new Date(CONFIG.dateISO).getTime();
+function tick() {
+  const d = Math.max(0, target - Date.now());
+  $("cdD").textContent = Math.floor(d / 864e5);
+  $("cdH").textContent = Math.floor(d % 864e5 / 36e5);
+  $("cdM").textContent = Math.floor(d % 36e5 / 6e4);
+  $("cdS").textContent = Math.floor(d % 6e4 / 1e3);
+}
+tick(); setInterval(tick, 1000);
+
+/* ---------- kalendarga qo'shish (.ics) ---------- */
+$("calBtn").addEventListener("click", () => {
+  const f = (d) => d.toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
+  const starts = [target, new Date(CONFIG.bazmISO).getTime()], lens = [3, 5];
+  const ev = CONFIG.venues.map((v, i) => ["BEGIN:VEVENT",
+    "UID:" + Date.now() + "-" + i + "@taklifnoma", "DTSTAMP:" + f(new Date()),
+    "DTSTART:" + f(new Date(starts[i])), "DTEND:" + f(new Date(starts[i] + lens[i] * 36e5)),
+    `SUMMARY:${v.tag} — ${CONFIG.groom} & ${CONFIG.bride} to‘yi`, `LOCATION:${v.name}, ${v.address}`,
+    "BEGIN:VALARM", "TRIGGER:-PT2H", "ACTION:DISPLAY", "DESCRIPTION:" + v.tag + " bugun!", "END:VALARM",
+    "END:VEVENT"].join("\r\n"));
+  const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//taklifnoma//UZ", ...ev, "END:VCALENDAR"].join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
+  a.download = "toy-taklifnoma.ics"; a.click();
+});
+
+/* ---------- RSVP ---------- */
+$("rsvp").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const name = $("rName").value.trim(), att = document.querySelector("input[name=att]:checked");
+  if (!name || !att) { $("rErr").textContent = "Iltimos, ismingizni yozing va javobni tanlang."; return; }
+  $("rErr").textContent = ""; $("rBtn").disabled = true;
+  const msg = `👤 ${name}\n✅ ${att.value}\n👥 ${$("rCount").value} kishi` + ($("rWish").value.trim() ? `\n💌 ${$("rWish").value.trim()}` : "");
+  try {
+    if (CONFIG.ntfyTopic) {
+      const r = await fetch("https://ntfy.sh/" + CONFIG.ntfyTopic, { method: "POST", body: msg,
+        headers: { "Title": "To'y taklifnomasi: yangi javob", "Tags": "wedding,ring" } });
+      if (!r.ok) throw 0;
+    }
+    $("thanksText").textContent = att.value.startsWith("Afsuski")
+      ? "Javobingiz uchun rahmat! Duolaringizni kutib qolamiz."
+      : "Javobingiz qabul qilindi. Sizni to‘yimizda ko‘rishdan baxtiyormiz!";
+    $("thanks").classList.add("show"); $("rsvp").reset();
+  } catch (_) { $("rErr").textContent = "Yuborib bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring."; }
+  $("rBtn").disabled = false;
+});
+$("thanksClose").addEventListener("click", () => $("thanks").classList.remove("show"));
+</script>
+</body>
+</html>
