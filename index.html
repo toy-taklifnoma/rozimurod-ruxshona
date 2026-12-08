@@ -355,28 +355,6 @@ footer small{display:block;margin-top:26px;font-size:13px;letter-spacing:.2em;co
     <div class="swatches rv d2" id="swatches"></div>
   </section>
 
-  <!-- RSVP -->
-  <section>
-    <h2 class="title rv">Kelasizmi?</h2>
-    <svg class="divider rv" viewBox="0 0 180 20"><path d="M0 10 H70 M110 10 H180" stroke="#c59d4a" stroke-width="1"/><path d="M90 2 l7 8 -7 8 -7 -8z" fill="none" stroke="#c59d4a"/><circle cx="90" cy="10" r="2" fill="#c59d4a"/></svg>
-    <p class="lead rv d1" style="margin-bottom:22px">Iltimos, tashrifingizni oldindan tasdiqlang — biz sizni kutib olishga tayyorlanamiz.</p>
-    <form id="rsvp" class="rv d2" novalidate>
-      <label class="f">Ismingiz<input type="text" id="rName" autocomplete="name" placeholder="Masalan: Akmal aka"></label>
-      <div><span class="f" style="font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--lilac-d)">Javobingiz</span>
-        <div class="choices">
-          <label><input type="radio" name="att" value="Albatta kelaman"> Albatta kelaman</label>
-          <label><input type="radio" name="att" value="Oilam bilan kelaman"> Oilam bilan kelaman</label>
-          <label><input type="radio" name="att" value="Afsuski, kela olmayman"> Afsuski, kela olmayman</label>
-        </div>
-      </div>
-      <label class="f">Necha kishi bo‘lasiz?
-        <select id="rCount"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option></select></label>
-      <label class="f">Tilagingiz (ixtiyoriy)<textarea id="rWish" rows="3" placeholder="Yosh oila va to‘ybolalarga tilaklaringiz…"></textarea></label>
-      <div class="err" id="rErr"></div>
-      <button class="btn" id="rBtn" type="submit">Javobni yuborish</button>
-    </form>
-  </section>
-
   <footer>
     <div class="lead rv">Hurmat bilan,</div>
     <div class="sign rv d1">Abdusamad Qurbonovlar</div>
@@ -385,10 +363,6 @@ footer small{display:block;margin-top:26px;font-size:13px;letter-spacing:.2em;co
   </footer>
 </main>
 
-<div class="modal" id="thanks"><div class="modal-card">
-  <h3>Rahmat!</h3><p id="thanksText">Javobingiz qabul qilindi. Sizni to‘yimizda ko‘rishdan baxtiyormiz!</p>
-  <button class="btn" id="thanksClose">Yopish</button>
-</div></div>
 
 <script>
 /* =====================  SOZLAMALAR  ===================== */
@@ -572,27 +546,6 @@ $("calBtn").addEventListener("click", () => {
   a.download = "toy-taklifnoma.ics"; a.click();
 });
 
-/* ---------- RSVP ---------- */
-$("rsvp").addEventListener("submit", async (ev) => {
-  ev.preventDefault();
-  const name = $("rName").value.trim(), att = document.querySelector("input[name=att]:checked");
-  if (!name || !att) { $("rErr").textContent = "Iltimos, ismingizni yozing va javobni tanlang."; return; }
-  $("rErr").textContent = ""; $("rBtn").disabled = true;
-  const msg = `👤 ${name}\n✅ ${att.value}\n👥 ${$("rCount").value} kishi` + ($("rWish").value.trim() ? `\n💌 ${$("rWish").value.trim()}` : "");
-  try {
-    if (CONFIG.ntfyTopic) {
-      const r = await fetch("https://ntfy.sh/" + CONFIG.ntfyTopic, { method: "POST", body: msg,
-        headers: { "Title": "To'y taklifnomasi: yangi javob", "Tags": "wedding,ring" } });
-      if (!r.ok) throw 0;
-    }
-    $("thanksText").textContent = att.value.startsWith("Afsuski")
-      ? "Javobingiz uchun rahmat! Duolaringizni kutib qolamiz."
-      : "Javobingiz qabul qilindi. Sizni to‘yimizda ko‘rishdan baxtiyormiz!";
-    $("thanks").classList.add("show"); $("rsvp").reset();
-  } catch (_) { $("rErr").textContent = "Yuborib bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring."; }
-  $("rBtn").disabled = false;
-});
-$("thanksClose").addEventListener("click", () => $("thanks").classList.remove("show"));
 </script>
 </body>
 </html>
